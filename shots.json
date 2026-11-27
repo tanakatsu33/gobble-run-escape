@@ -1,0 +1,6 @@
+[
+  { "name": "1-start.jpg", "url": "?shot=start&seed=1" },
+  { "name": "2-play.jpg", "url": "?shot=play&seed=1" },
+  { "name": "3-end.jpg", "url": "?shot=end&seed=1" },
+  { "name": "4-escaped.jpg", "url": "?shot=escaped&seed=1" }
+]
